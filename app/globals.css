@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-caveat: var(--font-caveat), cursive;
+  --font-stencil: var(--font-stencil), monospace;
+  --font-sans: var(--font-sans), sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  background-image: 
+      linear-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: #1f2937;
+}
+
+/* 3D Numpad Buttons */
+.numpad-btn {
+  background-color: #ffffff;
+  border: 2px solid #9ca3af;
+  border-bottom-width: 6px;
+  border-radius: 12px;
+  color: #374151;
+  transition: all 0.05s ease;
+}
+
+.numpad-btn:active, .numpad-btn.simulated-active {
+  border-bottom-width: 2px;
+  transform: translateY(4px);
+  background-color: #f3f4f6;
+}
+
+/* Play Again Button */
+.play-btn {
+  background-color: #111827;
+  color: white;
+  border-radius: 9999px;
+  box-shadow: 0 8px 0px #374151;
+  transition: all 0.1s ease;
+}
+
+.play-btn:active {
+  box-shadow: 0 0px 0px #374151;
+  transform: translateY(8px);
+}
